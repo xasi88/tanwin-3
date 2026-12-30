@@ -1052,6 +1052,7 @@ a.drill:hover { transform: translateY(-2px); border-color: var(--accent); }
 .page-no { min-width: 64px; height: 48px; border-radius: 14px; border: 2px solid color-mix(in srgb, var(--gold) 45%, var(--line)); background: var(--gold-soft); color: var(--gold-text); font: 400 1.5rem/1 "Amiri Quran", serif; cursor: pointer; }
 .page-picker .row .text-in { flex: 1; }
 .pp-note { margin: 12px 0 0; }
+.set-row > .btn[hidden] { display: none; } /* «Скачать» в «Коран без интернета»: всё скачано, кнопки нет */
 .juz-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(62px, 1fr)); gap: 8px; }
 .juz-btn { display: grid; justify-items: center; padding: 8px 4px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); cursor: pointer; }
 .juz-btn b { font-size: 1.1rem; }
