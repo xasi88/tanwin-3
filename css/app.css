@@ -1125,8 +1125,6 @@ a.drill:hover { transform: translateY(-2px); border-color: var(--accent); }
 
 .snd-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .snd-row:has(> :last-child:nth-child(2)) { grid-template-columns: repeat(2, minmax(0, 1fr)); } /* две плитки (5.1): без пустого места третьей */
-.snd-row:has(> :last-child:nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)); } /* четыре формы буквы: в ряд, на телефоне два на два */
-@media (max-width: 480px) { .snd-row:has(> :last-child:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .snd-tile { position: relative; display: grid; justify-items: center; align-content: center; gap: 0; min-width: 0; padding: 6px 6px 10px; border-radius: 20px; border: 2px solid var(--line); background: var(--card); box-shadow: 0 4px 0 var(--line); cursor: pointer; color: var(--ink); transition: transform .1s, box-shadow .1s, border-color .2s, background .2s; }
 .snd-tile:hover { border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); }
 .snd-tile:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--line); }
